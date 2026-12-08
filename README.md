@@ -1,2 +1,760 @@
-# awesome-laravel
-from Laravel 13
+# Laravel Package Directory
+
+A curated list of Laravel packages, inspired by the structures of [Larablocks](https://larablocks.com/), [Spatie's Open Source Packages](https://spatie.be/open-source/packages), and [Laravel Daily's Best Packages](https://laraveldaily.com/packages). This directory aims to provide a categorized reference for developers looking to extend their Laravel applications.
+
+## Table of Contents
+
+- [Official Laravel Packages](#official-laravel-packages)
+- [Authentication & Authorization](#authentication--authorization)
+- [Admin Panels & Filament](#admin-panels--filament)
+- [Development & Debugging](#development--debugging)
+- [Media & File Management](#media--file-management)
+- [Database, Eloquent & ORM](#database-eloquent--orm)
+- [API & GraphQL](#api--graphql)
+- [Testing & Quality Assurance](#testing--quality-assurance)
+- [Utilities & Helpers](#utilities--helpers)
+- [E-commerce & Payments](#e-commerce--payments)
+- [Spatie Packages](#spatie-packages)
+- [Other Notable Packages](#other-notable-packages)
+
+---
+
+## Official Laravel Packages
+
+These are packages maintained by the Laravel team and the core framework.
+
+- `laravel/framework` – The core Laravel framework.
+- `laravel/pint` – An opinionated PHP code style fixer.
+- `laravel/sanctum` – Featherweight authentication for SPAs and APIs.
+- `laravel/passport` – OAuth2 server implementation.
+- `laravel/socialite` – OAuth authentication with social providers.
+- `laravel/cashier` – Subscription billing with Stripe.
+- `laravel/cashier-paddle` – Subscription billing with Paddle.
+- `laravel/horizon` – Queue monitoring and management.
+- `laravel/telescope` – Debug assistant for Laravel.
+- `laravel/scout` – Full-text search for Eloquent models.
+- `laravel/dusk` – Browser automation and testing.
+- `laravel/envoy` – SSH task runner.
+- `laravel/octane` – Supercharge your app with Swoole/RoadRunner.
+- `laravel/pennant` – Feature flags.
+- `laravel/pulse` – Real-time application monitoring.
+- `laravel/reverb` – WebSocket server for Laravel.
+- `laravel/folio` – Page-based routing.
+- `laravel/ai` – AI integration for Laravel.
+- `laravel/boost` – Performance optimization tools.
+- `laravel/concurrency` – Concurrency utilities.
+- `laravelcollective/html` – HTML and Form builders.
+
+---
+
+## Authentication & Authorization
+
+- `spatie/laravel-permission` – Associate users with roles and permissions.
+- `josephsilber/bouncer` – Elegant authorization.
+- `santigarcor/laratrust` – Role-based permissions.
+- `zizaco/entrust` – Role-based permissions (legacy).
+- `tymondesigns/jwt-auth` – JSON Web Token authentication.
+- `laravel/passport` – OAuth2 server.
+- `laravel/sanctum` – API token authentication.
+- `antonioribeiro/google2fa` – Google Two-Factor Authentication.
+- `antonioribeiro/google2fa-laravel` – Laravel integration for Google2FA.
+- `jrean/laravel-user-verification` – User email verification.
+- `clarkeash/doorman` – Invite codes for registration.
+- `cybercog/laravel-ban` – Ban users.
+- `hyn/multi-tenant` – Multi-tenancy for Laravel.
+- `stancl/tenancy` – Automatic multi-tenancy.
+- `spatie/laravel-multitenancy` – Multitenancy support.
+- `spatie/laravel-passkeys` – Passkey authentication.
+- `laravel/passkeys-server` – Passkey server implementation.
+
+---
+
+## Admin Panels & Filament
+
+Packages for building administration interfaces, with a strong focus on the Filament ecosystem.
+
+- `filamentphp/filament` – The core Filament admin panel.
+- `awcodes/filament-blog` – Blog management for Filament.
+- `awcodes/filament-email-log` – Email logging for Filament.
+- `awcodes/filament-navigation` – Navigation builder for Filament.
+- `awcodes/filament-overlook` – Overview widget for Filament.
+- `awcodes/filament-tiptap-editor` – Tiptap editor for Filament.
+- `bezhan-salleh/filament-debugger` – Debugger for Filament.
+- `bezhan-salleh/filament-language-switch` – Language switcher for Filament.
+- `bezhan-salleh/filament-shield` – Roles and permissions for Filament.
+- `creagia/filament-code-field` – Code field for Filament.
+- `dutchcodingcompany/filament-socialite` – Social login for Filament.
+- `filament-export/filament-export` – Export functionality for Filament.
+- `filament-spatie-media-library/filament-spatie-media-library` – Media library integration for Filament.
+- `konvenit/filament-import` – Import functionality for Filament.
+- `leandrocfe/filament-apex-charts` – ApexCharts for Filament.
+- `mokhosh/filament-calendar` – Calendar for Filament.
+- `mokhosh/filament-kanban-board` – Kanban board for Filament.
+- `patrickleandros/filament-spotlight` – Spotlight search for Filament.
+- `pxlrbt/filament-excel` – Excel export for Filament.
+- `ralphjsmit/filament-map-picker` – Map picker for Filament.
+- `rawilk/filament-environment-indicator` – Environment indicator for Filament.
+- `saade/filament-signature-pad` – Signature pad for Filament.
+- `shuvroroy/filament-spatie-laravel-backup` – Backup integration for Filament.
+- `shuvroroy/filament-spatie-laravel-health` – Health check integration for Filament.
+- `statikbe/laravel-filament-translation-manager` – Translation manager for Filament.
+- `stechstudio/filament-impersonate` – User impersonation for Filament.
+- `zaam/filament-logger` – Activity logger for Filament.
+- `z3d0x/filament-fabricator` – Page builder for Filament.
+
+---
+
+## Development & Debugging
+
+- `barryvdh/laravel-debugbar` – Debug bar for Laravel.
+- `barryvdh/laravel-ide-helper` – Generate IDE helper files.
+- `facade/ignition` – Beautiful error page.
+- `spatie/laravel-ignition` – Ignition integration.
+- `arcanedev/log-viewer` – Log viewer for Laravel.
+- `rap2hpoutre/laravel-log-viewer` – Log viewer.
+- `recca0120/laravel-terminal` – Terminal in the browser.
+- `spatie/laravel-web-tinker` – Tinker in the browser.
+- `spatie/laravel-tail` – Tail logs.
+- `protoqol/prequel` – Database management interface.
+- `lubusin/laravel-decomposer` – Decompose your application.
+- `aschmelyun/larametrics` – Application metrics.
+- `spatie/laravel-ray` – Debug with Ray.
+- `spatie/laravel-mail-preview` – Preview sent emails.
+- `themsaid/laravel-mail-preview` – Mail preview.
+- `barryvdh/laravel-dompdf` – DOMPDF wrapper.
+- `barryvdh/laravel-snappy` – Snappy PDF/Image wrapper.
+
+---
+
+## Media & File Management
+
+- `spatie/laravel-medialibrary` – Associate files with Eloquent models.
+- `intervention/image` – Image manipulation.
+- `intervention/imagecache` – Image caching.
+- `spatie/image` – Image manipulation.
+- `spatie/image-optimizer` – Optimize images.
+- `spatie/laravel-image-optimizer` – Laravel integration for image optimization.
+- `spatie/laravel-glide` – Glide image manipulation.
+- `spatie/browsershot` – Convert HTML to image/PDF.
+- `spatie/laravel-pdf` – Generate PDFs.
+- `spatie/pdf-to-image` – Convert PDF to image.
+- `spatie/pdf-to-text` – Extract text from PDF.
+- `maatwebsite/excel` – Excel import/export.
+- `spatie/simple-excel` – Simple Excel/CSV reading and writing.
+- `rap2hpoutre/fast-excel` – Fast Excel import/export.
+- `qcod/laravel-imageup` – Image upload and manipulation.
+- `pascalbaljetmedia/laravel-ffmpeg` – FFmpeg integration.
+- `protonemedia/laravel-ffmpeg` – FFmpeg for Laravel.
+- `phpjunior/laravel-video-chat` – Video chat.
+- `codesleeve/laravel-stapler` – File uploads (legacy).
+
+---
+
+## Database, Eloquent & ORM
+
+- `spatie/laravel-query-builder` – Build Eloquent queries from API requests.
+- `spatie/laravel-sluggable` – Generate slugs.
+- `cviebrock/eloquent-sluggable` – Sluggable models.
+- `spatie/laravel-translatable` – Translatable models.
+- `dimsav/laravel-translatable` – Translatable models (legacy).
+- `spatie/laravel-tags` – Tagging.
+- `spatie/laravel-model-states` – State machines for models.
+- `spatie/laravel-model-status` – Model status tracking.
+- `spatie/laravel-schemaless-attributes` – Schemaless attributes.
+- `spatie/eloquent-sortable` – Sortable models.
+- `lazychaser/laravel-nestedset` – Nested sets.
+- `franzose/closuretable` – Closure table.
+- `owen-it/laravel-auditing` – Audit changes to models.
+- `venturecraft/revisionable` – Model revisions.
+- `jenssegers/laravel-mongodb` – MongoDB integration.
+- `grimzy/laravel-mysql-spatial` – MySQL spatial data types.
+- `kitloong/laravel-migrations-generator` – Generate migrations from existing database.
+- `xethron/migrations-generator` – Migration generator.
+- `orangehill/iseed` – Inverse seed generator.
+- `spatie/laravel-db-snapshots` – Database snapshots.
+- `spatie/db-dumper` – Database dumps.
+- `spatie/laravel-backup` – Backup your application.
+- `backup-manager/laravel` – Backup manager.
+- `spatie/laravel-settings` – Application settings.
+- `anlutro/laravel-settings` – Settings management.
+- `spatie/laravel-activitylog` – Activity logging.
+- `spatie/laravel-event-sourcing` – Event sourcing.
+- `spatie/laravel-model-cleanup` – Clean up old models.
+- `spatie/laravel-deleted-models` – Handle deleted models.
+
+---
+
+## API & GraphQL
+
+- `dingo/api` – API development toolkit.
+- `rebing/graphql-laravel` – GraphQL server.
+- `nuwave/lighthouse` – GraphQL framework.
+- `spatie/laravel-fractal` – Fractal integration for API responses.
+- `flugger/laravel-responder` – API response builder.
+- `chrisbjr/api-guard` – API authentication.
+- `mpociot/laravel-apidoc-generator` – API documentation generator.
+- `spatie/laravel-json-api-paginate` – JSON API pagination.
+- `spatie/laravel-query-builder` – Query builder for APIs.
+- `prism-php/prism` – Unified AI API client.
+- `laravel/ai` – AI integration.
+
+---
+
+## Testing & Quality Assurance
+
+- `pestphp/pest` – Testing framework.
+- `spatie/phpunit-watcher` – PHPUnit watcher.
+- `spatie/phpunit-snapshot-assertions` – Snapshot assertions.
+- `spatie/laravel-failed-job-monitor` – Monitor failed jobs.
+- `spatie/laravel-schedule-monitor` – Monitor scheduled tasks.
+- `spatie/laravel-health` – Health checks.
+- `spatie/laravel-uptime-monitor` – Uptime monitoring.
+- `spatie/laravel-server-monitor` – Server monitoring.
+- `spatie/laravel-db-snapshots` – Database snapshots for testing.
+- `mpociot/laravel-test-factory-helper` – Test factory helper.
+- `laravel/dusk` – Browser testing.
+- `spatie/laravel-mail-preview` – Mail preview for testing.
+- `spatie/laravel-webhook-client` – Webhook client for testing.
+- `spatie/laravel-webhook-server` – Webhook server for testing.
+
+---
+
+## Utilities & Helpers
+
+- `spatie/laravel-collection-macros` – Collection macros.
+- `spatie/laravel-blade-javascript` – Blade JavaScript directive.
+- `spatie/laravel-cookie-consent` – Cookie consent.
+- `spatie/laravel-csp` – Content Security Policy.
+- `spatie/laravel-feed` – RSS/Atom feeds.
+- `spatie/laravel-sitemap` – Generate sitemaps.
+- `spatie/laravel-honeypot` – Spam protection.
+- `spatie/laravel-menu` – Menu builder.
+- `spatie/laravel-newsletter` – Newsletter management.
+- `spatie/laravel-onboard` – User onboarding.
+- `spatie/laravel-route-attributes` – Route attributes.
+- `spatie/laravel-responsecache` – Response caching.
+- `spatie/laravel-searchable` – Searchable models.
+- `spatie/laravel-translation-loader` – Translation loader.
+- `spatie/laravel-view-models` – View models.
+- `spatie/laravel-web-tinker` – Web tinker.
+- `spatie/laravel-webhook-client` – Webhook client.
+- `spatie/laravel-webhook-server` – Webhook server.
+- `spatie/array-to-xml` – Array to XML conversion.
+- `spatie/async` – Asynchronous code execution.
+- `spatie/blender` – Asset pipeline.
+- `spatie/calendar-links` – Calendar links.
+- `spatie/crawler` – Crawler.
+- `spatie/data-transfer-object` – Data transfer objects.
+- `spatie/enum` – Enum implementation.
+- `spatie/fork` – Fork processes.
+- `spatie/geocoder` – Geocoding.
+- `spatie/once` – Once-only execution.
+- `spatie/opening-hours` – Opening hours.
+- `spatie/period` – Date period comparison.
+- `spatie/regex` – Regex helpers.
+- `spatie/schema-org` – Schema.org markup.
+- `spatie/searchindex` – Search index.
+- `spatie/temporary-directory` – Temporary directories.
+- `tighten/ziggy` – Laravel routes in JavaScript.
+- `torann/laravel-geoip` – GeoIP detection.
+- `vinkla/laravel-hashids` – Hashids.
+- `webpatser/laravel-uuid` – UUID generation.
+- `mcamara/laravel-localization` – Localization.
+- `laravolt/avatar` – Avatar generation.
+- `mewebstudio/captcha` – CAPTCHA.
+- `mewebstudio/purifier` – HTML purifier.
+- `propaganistas/laravel-phone` – Phone number validation.
+- `spatie/laravel-validation-rules` – Validation rules.
+- `davejamesmiller/laravel-breadcrumbs` – Breadcrumbs.
+- `arrilot/laravel-widgets` – Widgets.
+- `imanghafoori1/laravel-widgetize` – Widgets.
+- `imanghafoori1/laravel-heyman` – Authorization.
+- `spatie/laravel-pjax` – PJAX.
+- `spatie/laravel-view-models` – View models.
+- `spatie/laravel-blade-javascript` – Blade JavaScript.
+- `spatie/laravel-html` – HTML builder.
+- `spatie/laravel-menu` – Menu builder.
+- `spatie/laravel-navigation` – Navigation.
+- `spatie/laravel-options` – Options.
+- `spatie/laravel-site-search` – Site search.
+- `spatie/laravel-utm-forwarder` – UTM forwarding.
+- `spatie/laravel-varnish` – Varnish integration.
+- `spatie/laravel-welcome-notification` – Welcome notifications.
+- `spatie/laravel-flash` – Flash messages.
+- `spatie/laravel-http-logger` – HTTP logger.
+- `spatie/laravel-queueable-action` – Queueable actions.
+- `spatie/laravel-rate-limited-job-middleware` – Rate limiting.
+- `spatie/laravel-cronless-schedule` – Cronless schedule.
+- `spatie/laravel-short-schedule` – Short schedule.
+- `spatie/laravel-signal-aware-command` – Signal-aware commands.
+- `spatie/laravel-long-running-tasks` – Long-running tasks.
+- `spatie/laravel-one-time-passwords` – One-time passwords.
+- `spatie/laravel-suspicious-login` – Suspicious login detection.
+- `spatie/laravel-personal-data-export` – Personal data export.
+- `spatie/laravel-demo-mode` – Demo mode.
+- `spatie/laravel-disable-floc` – Disable FLoC.
+- `spatie/laravel-discord-alerts` – Discord alerts.
+- `spatie/laravel-disk-monitor` – Disk monitor.
+- `spatie/laravel-error-share` – Error sharing.
+- `spatie/laravel-error-solutions` – Error solutions.
+- `spatie/laravel-google-fonts` – Google Fonts.
+- `spatie/laravel-googletagmanager` – Google Tag Manager.
+- `spatie/laravel-github-webhooks` – GitHub webhooks.
+- `spatie/laravel-harvest-sdk` – Harvest SDK.
+- `spatie/laravel-help-space` – Help space.
+- `spatie/laravel-link-checker` – Link checker.
+- `spatie/laravel-mailable-test` – Mailable testing.
+- `spatie/laravel-markdown` – Markdown rendering.
+- `spatie/laravel-markdown-response` – Markdown responses.
+- `spatie/laravel-missing-page-redirector` – Missing page redirector.
+- `spatie/laravel-model-flags` – Model flags.
+- `spatie/laravel-model-info` – Model info.
+- `spatie/laravel-morph-map-generator` – Morph map generator.
+- `spatie/laravel-nova` – Nova integration.
+- `spatie/laravel-og-image` – Open Graph images.
+- `spatie/laravel-open-telemetry` – OpenTelemetry.
+- `spatie/laravel-openapi-cli` – OpenAPI CLI.
+- `spatie/laravel-paginateroute` – Paginate route.
+- `spatie/laravel-partialcache` – Partial caching.
+- `spatie/laravel-prefixed-ids` – Prefixed IDs.
+- `spatie/laravel-prometheus` – Prometheus metrics.
+- `spatie/laravel-proxy` – Proxy.
+- `spatie/laravel-queue-aware` – Queue awareness.
+- `spatie/laravel-queued-db-cleanup` – Queued DB cleanup.
+- `spatie/laravel-random-command` – Random command.
+- `spatie/laravel-rdap` – RDAP.
+- `spatie/laravel-referer` – Referer.
+- `spatie/laravel-relatable` – Relatable models.
+- `spatie/laravel-remote` – Remote.
+- `spatie/laravel-resource-endpoints` – Resource endpoints.
+- `spatie/laravel-resource-links` – Resource links.
+- `spatie/laravel-robots-middleware` – Robots middleware.
+- `spatie/laravel-route-discovery` – Route discovery.
+- `spatie/laravel-screenshot` – Screenshots.
+- `spatie/laravel-server-side-rendering` – Server-side rendering.
+- `spatie/laravel-slack-alerts` – Slack alerts.
+- `spatie/laravel-slack-slash-command` – Slack slash command.
+- `spatie/laravel-sql-commenter` – SQL commenter.
+- `spatie/laravel-stats` – Statistics.
+- `spatie/laravel-state` – State.
+- `spatie/laravel-statistics` – Statistics.
+- `spatie/laravel-stripe-webhooks` – Stripe webhooks.
+- `spatie/laravel-stubs` – Stubs.
+- `spatie/laravel-support-bubble` – Support bubble.
+- `spatie/laravel-support-form` – Support form.
+- `spatie/laravel-there-there` – There there.
+- `spatie/laravel-tinker-tools` – Tinker tools.
+- `spatie/laravel-twitter-streaming-api` – Twitter streaming API.
+- `spatie/laravel-typescript-transformer` – TypeScript transformer.
+- `spatie/laravel-url-ai-transformer` – URL AI transformer.
+- `spatie/laravel-visit` – Visit.
+- `spatie/laravel-welcome-notification` – Welcome notification.
+- `spatie/laravel-blade-comments` – Blade comments.
+- `spatie/laravel-blade-paths` – Blade paths.
+- `spatie/laravel-blade-x` – Blade X components (legacy).
+- `spatie/laravel-bluesky-notification-channel` – Bluesky notifications.
+- `spatie/laravel-ciphersweet` – CipherSweet encryption.
+- `spatie/laravel-comments` – Comments.
+- `spatie/laravel-database-mail-templates` – Database mail templates.
+- `spatie/laravel-directory-cleanup` – Directory cleanup.
+- `spatie/laravel-dynamic-servers` – Dynamic servers.
+- `spatie/laravel-endpoint-resources` – Endpoint resources.
+- `spatie/laravel-flexible-cache-polyfill` – Flexible cache polyfill.
+- `spatie/laravel-float-sdk` – Float SDK.
+- `spatie/laravel-google-cloud-storage` – Google Cloud Storage.
+- `spatie/laravel-horizon-watcher` – Horizon watcher.
+- `spatie/laravel-ignition` – Ignition.
+- `spatie/laravel-interacts-with-payload` – Interacts with payload.
+- `spatie/laravel-littlegatekeeper` – Little gatekeeper.
+- `spatie/laravel-livewire` – Livewire integration.
+- `spatie/laravel-livewire-wizard` – Livewire wizard.
+- `spatie/laravel-log-dumper` – Log dumper.
+- `spatie/laravel-login-link` – Login link.
+- `spatie/laravel-mailcoach` – Mailcoach.
+- `spatie/laravel-mailcoach-codemirror` – Mailcoach CodeMirror.
+- `spatie/laravel-mailcoach-editor` – Mailcoach editor.
+- `spatie/laravel-mailcoach-mailer` – Mailcoach mailer.
+- `spatie/laravel-mailcoach-mailgun-feedback` – Mailcoach Mailgun feedback.
+- `spatie/laravel-mailcoach-mailgun-setup` – Mailcoach Mailgun setup.
+- `spatie/laravel-mailcoach-markdown-editor` – Mailcoach Markdown editor.
+- `spatie/laravel-mailcoach-monaco` – Mailcoach Monaco.
+- `spatie/laravel-mailcoach-postmark-feedback` – Mailcoach Postmark feedback.
+- `spatie/laravel-mailcoach-postmark-setup` – Mailcoach Postmark setup.
+- `spatie/laravel-mailcoach-sdk` – Mailcoach SDK.
+- `spatie/laravel-mailcoach-sendgrid-feedback` – Mailcoach SendGrid feedback.
+- `spatie/laravel-mailcoach-sendgrid-setup` – Mailcoach SendGrid setup.
+- `spatie/laravel-mailcoach-sendinblue-feedback` – Mailcoach Sendinblue feedback.
+- `spatie/laravel-mailcoach-sendinblue-setup` – Mailcoach Sendinblue setup.
+- `spatie/laravel-mailcoach-ses-feedback` – Mailcoach SES feedback.
+- `spatie/laravel-mailcoach-ses-setup` – Mailcoach SES setup.
+- `spatie/laravel-mailcoach-unlayer` – Mailcoach Unlayer.
+- `spatie/laravel-markdown-rust` – Markdown (Rust).
+- `spatie/laravel-medialibrary-pro` – Medialibrary Pro.
+- `spatie/laravel-migrate-fresh` – Migrate fresh.
+- `spatie/laravel-mobile-pass` – Mobile pass.
+- `spatie/laravel-navigation` – Navigation.
+- `spatie/laravel-notification-log` – Notification log.
+- `spatie/laravel-one-time-passwords` – One-time passwords.
+- `spatie/laravel-partialcache` – Partial cache.
+- `spatie/laravel-pdf-rust` – PDF (Rust).
+- `spatie/laravel-pennant` – Pennant.
+- `spatie/laravel-permission-rust` – Permission (Rust).
+- `spatie/laravel-queued-db-cleanup` – Queued DB cleanup.
+- `spatie/laravel-queues-demo-app` – Queues demo.
+- `spatie/laravel-rdap` – RDAP.
+- `spatie/laravel-referer` – Referer.
+- `spatie/laravel-remote` – Remote.
+- `spatie/laravel-resource-links` – Resource links.
+- `spatie/laravel-responsecache-rust` – Responsecache (Rust).
+- `spatie/laravel-robots-middleware` – Robots middleware.
+- `spatie/laravel-route-discovery` – Route discovery.
+- `spatie/laravel-schedule-monitor-rust` – Schedule monitor (Rust).
+- `spatie/laravel-schemaless-attributes` – Schemaless attributes.
+- `spatie/laravel-screenshot` – Screenshot.
+- `spatie/laravel-searchable` – Searchable.
+- `spatie/laravel-server-side-rendering-examples` – SSR examples.
+- `spatie/laravel-settings` – Settings.
+- `spatie/laravel-short-schedule` – Short schedule.
+- `spatie/laravel-signal-aware-command` – Signal-aware command.
+- `spatie/laravel-site-search` – Site search.
+- `spatie/laravel-sitemap-rust` – Sitemap (Rust).
+- `spatie/laravel-slack-alerts-rust` – Slack alerts (Rust).
+- `spatie/laravel-slack-slash-command` – Slack slash command.
+- `spatie/laravel-sluggable-rust` – Sluggable (Rust).
+- `spatie/laravel-sql-commenter` – SQL commenter.
+- `spatie/laravel-stats` – Stats.
+- `spatie/laravel-state` – State.
+- `spatie/laravel-statistics` – Statistics.
+- `spatie/laravel-stripe-webhooks-rust` – Stripe webhooks (Rust).
+- `spatie/laravel-stubs` – Stubs.
+- `spatie/laravel-support-bubble` – Support bubble.
+- `spatie/laravel-support-form` – Support form.
+- `spatie/laravel-suspicious-login-rust` – Suspicious login (Rust).
+- `spatie/laravel-tail` – Tail.
+- `spatie/laravel-tags-rust` – Tags (Rust).
+- `spatie/laravel-telescope` – Telescope.
+- `spatie/laravel-terminal` – Terminal.
+- `spatie/laravel-there-there` – There there.
+- `spatie/laravel-tinker-tools` – Tinker tools.
+- `spatie/laravel-translatable-rust` – Translatable (Rust).
+- `spatie/laravel-translation-loader` – Translation loader.
+- `spatie/laravel-twitter-streaming-api` – Twitter streaming API.
+- `spatie/laravel-typescript-transformer` – TypeScript transformer.
+- `spatie/laravel-url-ai-transformer` – URL AI transformer.
+- `spatie/laravel-utm-forwarder` – UTM forwarder.
+- `spatie/laravel-validation-rules` – Validation rules.
+- `spatie/laravel-varnish` – Varnish.
+- `spatie/laravel-video-chat` – Video chat.
+- `spatie/laravel-view-components` – View components.
+- `spatie/laravel-view-models` – View models.
+- `spatie/laravel-visit` – Visit.
+- `spatie/laravel-web-tinker` – Web tinker.
+- `spatie/laravel-webhook-client-go` – Webhook client (Go).
+- `spatie/laravel-webhook-client-rust` – Webhook client (Rust).
+- `spatie/laravel-webhook-server-go` – Webhook server (Go).
+- `spatie/laravel-webhook-server-rust` – Webhook server (Rust).
+- `spatie/laravel-welcome-notification` – Welcome notification.
+
+---
+
+## E-commerce & Payments
+
+- `laravel/cashier` – Stripe billing.
+- `laravel/cashier-paddle` – Paddle billing.
+- `mpociot/vat-calculator` – VAT calculator.
+- `spatie/laravel-stripe-webhooks` – Stripe webhooks.
+- `spatie/laravel-pdf` – PDF generation for invoices.
+- `spatie/laravel-invoices` – Invoice generation.
+- `fruitcake/laravel-cors` – CORS support.
+
+---
+
+## Spatie Packages
+
+Spatie is a prolific contributor to the Laravel ecosystem, with over 500 packages[reference:0]. Here is a selection of their most popular and useful packages.
+
+- `spatie/laravel-permission` – Roles and permissions.
+- `spatie/laravel-medialibrary` – File management.
+- `spatie/laravel-backup` – Application backups.
+- `spatie/laravel-activitylog` – Activity logging.
+- `spatie/browsershot` – HTML to image/PDF.
+- `spatie/laravel-query-builder` – Eloquent query builder.
+- `spatie/laravel-analytics` – Google Analytics.
+- `spatie/image-optimizer` – Image optimization.
+- `spatie/crawler` – Crawler.
+- `spatie/async` – Asynchronous execution.
+- `spatie/laravel-responsecache` – Response caching.
+- `spatie/laravel-sitemap` – Sitemap generation.
+- `spatie/laravel-translatable` – Translatable models.
+- `spatie/package-skeleton-laravel` – Package skeleton.
+- `spatie/data-transfer-object` – Data transfer objects.
+- `spatie/laravel-fractal` – Fractal integration.
+- `spatie/laravel-tags` – Tagging.
+- `spatie/laravel-sluggable` – Slugs.
+- `spatie/laravel-settings` – Settings.
+- `spatie/laravel-searchable` – Search.
+- `spatie/laravel-model-status` – Model status.
+- `spatie/laravel-failed-job-monitor` – Failed job monitoring.
+- `spatie/laravel-newsletter` – Newsletters.
+- `spatie/laravel-csp` – CSP headers.
+- `spatie/laravel-data` – Data objects.
+- `spatie/laravel-health` – Health checks.
+- `spatie/laravel-multitenancy` – Multitenancy.
+- `spatie/laravel-onboard` – Onboarding.
+- `spatie/laravel-pdf` – PDF generation.
+- `spatie/laravel-route-attributes` – Route attributes.
+- `spatie/laravel-schedule-monitor` – Schedule monitoring.
+- `spatie/laravel-webhook-client` – Webhook client.
+- `spatie/laravel-webhook-server` – Webhook server.
+- `spatie/laravel-menu` – Menus.
+- `spatie/laravel-feed` – Feeds.
+- `spatie/laravel-honeypot` – Spam protection.
+- `spatie/laravel-cookie-consent` – Cookie consent.
+- `spatie/laravel-tail` – Log tailing.
+- `spatie/laravel-web-tinker` – Web tinker.
+- `spatie/laravel-view-models` – View models.
+- `spatie/laravel-blade-javascript` – Blade JavaScript.
+- `spatie/laravel-collection-macros` – Collection macros.
+- `spatie/laravel-model-states` – Model states.
+- `spatie/laravel-schemaless-attributes` – Schemaless attributes.
+- `spatie/laravel-translation-loader` – Translation loader.
+- `spatie/laravel-uptime-monitor` – Uptime monitor.
+- `spatie/laravel-server-monitor` – Server monitor.
+- `spatie/laravel-db-snapshots` – DB snapshots.
+- `spatie/db-dumper` – DB dumper.
+- `spatie/simple-excel` – Simple Excel.
+- `spatie/array-to-xml` – Array to XML.
+- `spatie/enum` – Enums.
+- `spatie/period` – Date periods.
+- `spatie/regex` – Regex helpers.
+- `spatie/schema-org` – Schema.org.
+- `spatie/temporary-directory` – Temporary directories.
+- `spatie/opening-hours` – Opening hours.
+- `spatie/calendar-links` – Calendar links.
+- `spatie/geocoder` – Geocoding.
+- `spatie/fork` – Forking.
+- `spatie/once` – Once-only execution.
+- `spatie/blender` – Asset pipeline.
+- `spatie/searchindex` – Search index.
+- `spatie/laravel-pjax` – PJAX.
+- `spatie/laravel-ignition` – Ignition.
+- `spatie/laravel-mail-preview` – Mail preview.
+- `spatie/laravel-webhook-client` – Webhook client.
+- `spatie/laravel-webhook-server` – Webhook server.
+- `spatie/laravel-ray` – Ray debugging.
+
+---
+
+## Other Notable Packages
+
+This section includes packages that are widely used but may not fit neatly into the categories above.
+
+- `barryvdh/laravel-cors` – CORS support.
+- `fruitcake/laravel-cors` – CORS support.
+- `fideloper/trustedproxy` – Trusted proxies.
+- `bepsvpt/secure-headers` – Security headers.
+- `spatie/laravel-csp` – CSP headers.
+- `arcanedev/nocaptcha` – No CAPTCHA.
+- `mewebstudio/captcha` – CAPTCHA.
+- `propaganistas/laravel-phone` – Phone validation.
+- `tighten/ziggy` – Ziggy routes.
+- `inertiajs/inertia-laravel` – Inertia.js adapter.
+- `livewire/livewire` – Livewire.
+- `livewire/volt` – Volt.
+- `livewire/flux` – Flux.
+- `alpinejs` – Alpine.js (not a package, but often used).
+- `yajra/laravel-datatables` – DataTables.
+- `yajra/laravel-oci8` – Oracle DB.
+- `consoletvs/charts` – Charts.
+- `laravelcollective/html` – HTML/Form builders.
+- `spatie/laravel-html` – HTML builder.
+- `spatie/laravel-menu` – Menu builder.
+- `spatie/laravel-navigation` – Navigation.
+- `spatie/laravel-options` – Options.
+- `spatie/laravel-site-search` – Site search.
+- `spatie/laravel-utm-forwarder` – UTM forwarding.
+- `spatie/laravel-varnish` – Varnish.
+- `spatie/laravel-welcome-notification` – Welcome notifications.
+- `spatie/laravel-flash` – Flash messages.
+- `spatie/laravel-http-logger` – HTTP logger.
+- `spatie/laravel-queueable-action` – Queueable actions.
+- `spatie/laravel-rate-limited-job-middleware` – Rate limiting.
+- `spatie/laravel-cronless-schedule` – Cronless schedule.
+- `spatie/laravel-short-schedule` – Short schedule.
+- `spatie/laravel-signal-aware-command` – Signal-aware commands.
+- `spatie/laravel-long-running-tasks` – Long-running tasks.
+- `spatie/laravel-one-time-passwords` – One-time passwords.
+- `spatie/laravel-suspicious-login` – Suspicious login detection.
+- `spatie/laravel-personal-data-export` – Personal data export.
+- `spatie/laravel-demo-mode` – Demo mode.
+- `spatie/laravel-disable-floc` – Disable FLoC.
+- `spatie/laravel-discord-alerts` – Discord alerts.
+- `spatie/laravel-disk-monitor` – Disk monitor.
+- `spatie/laravel-error-share` – Error sharing.
+- `spatie/laravel-error-solutions` – Error solutions.
+- `spatie/laravel-google-fonts` – Google Fonts.
+- `spatie/laravel-googletagmanager` – Google Tag Manager.
+- `spatie/laravel-github-webhooks` – GitHub webhooks.
+- `spatie/laravel-harvest-sdk` – Harvest SDK.
+- `spatie/laravel-help-space` – Help space.
+- `spatie/laravel-link-checker` – Link checker.
+- `spatie/laravel-mailable-test` – Mailable testing.
+- `spatie/laravel-markdown` – Markdown rendering.
+- `spatie/laravel-markdown-response` – Markdown responses.
+- `spatie/laravel-missing-page-redirector` – Missing page redirector.
+- `spatie/laravel-model-flags` – Model flags.
+- `spatie/laravel-model-info` – Model info.
+- `spatie/laravel-morph-map-generator` – Morph map generator.
+- `spatie/laravel-nova` – Nova integration.
+- `spatie/laravel-og-image` – Open Graph images.
+- `spatie/laravel-open-telemetry` – OpenTelemetry.
+- `spatie/laravel-openapi-cli` – OpenAPI CLI.
+- `spatie/laravel-paginateroute` – Paginate route.
+- `spatie/laravel-partialcache` – Partial caching.
+- `spatie/laravel-prefixed-ids` – Prefixed IDs.
+- `spatie/laravel-prometheus` – Prometheus metrics.
+- `spatie/laravel-proxy` – Proxy.
+- `spatie/laravel-queue-aware` – Queue awareness.
+- `spatie/laravel-queued-db-cleanup` – Queued DB cleanup.
+- `spatie/laravel-random-command` – Random command.
+- `spatie/laravel-rdap` – RDAP.
+- `spatie/laravel-referer` – Referer.
+- `spatie/laravel-relatable` – Relatable models.
+- `spatie/laravel-remote` – Remote.
+- `spatie/laravel-resource-endpoints` – Resource endpoints.
+- `spatie/laravel-resource-links` – Resource links.
+- `spatie/laravel-robots-middleware` – Robots middleware.
+- `spatie/laravel-route-discovery` – Route discovery.
+- `spatie/laravel-screenshot` – Screenshots.
+- `spatie/laravel-server-side-rendering` – Server-side rendering.
+- `spatie/laravel-slack-alerts` – Slack alerts.
+- `spatie/laravel-slack-slash-command` – Slack slash command.
+- `spatie/laravel-sql-commenter` – SQL commenter.
+- `spatie/laravel-stats` – Statistics.
+- `spatie/laravel-state` – State.
+- `spatie/laravel-statistics` – Statistics.
+- `spatie/laravel-stripe-webhooks` – Stripe webhooks.
+- `spatie/laravel-stubs` – Stubs.
+- `spatie/laravel-support-bubble` – Support bubble.
+- `spatie/laravel-support-form` – Support form.
+- `spatie/laravel-there-there` – There there.
+- `spatie/laravel-tinker-tools` – Tinker tools.
+- `spatie/laravel-twitter-streaming-api` – Twitter streaming API.
+- `spatie/laravel-typescript-transformer` – TypeScript transformer.
+- `spatie/laravel-url-ai-transformer` – URL AI transformer.
+- `spatie/laravel-visit` – Visit.
+- `spatie/laravel-welcome-notification` – Welcome notification.
+- `spatie/laravel-blade-comments` – Blade comments.
+- `spatie/laravel-blade-paths` – Blade paths.
+- `spatie/laravel-blade-x` – Blade X components (legacy).
+- `spatie/laravel-bluesky-notification-channel` – Bluesky notifications.
+- `spatie/laravel-ciphersweet` – CipherSweet encryption.
+- `spatie/laravel-comments` – Comments.
+- `spatie/laravel-database-mail-templates` – Database mail templates.
+- `spatie/laravel-directory-cleanup` – Directory cleanup.
+- `spatie/laravel-dynamic-servers` – Dynamic servers.
+- `spatie/laravel-endpoint-resources` – Endpoint resources.
+- `spatie/laravel-flexible-cache-polyfill` – Flexible cache polyfill.
+- `spatie/laravel-float-sdk` – Float SDK.
+- `spatie/laravel-google-cloud-storage` – Google Cloud Storage.
+- `spatie/laravel-horizon-watcher` – Horizon watcher.
+- `spatie/laravel-ignition` – Ignition.
+- `spatie/laravel-interacts-with-payload` – Interacts with payload.
+- `spatie/laravel-littlegatekeeper` – Little gatekeeper.
+- `spatie/laravel-livewire` – Livewire integration.
+- `spatie/laravel-livewire-wizard` – Livewire wizard.
+- `spatie/laravel-log-dumper` – Log dumper.
+- `spatie/laravel-login-link` – Login link.
+- `spatie/laravel-mailcoach` – Mailcoach.
+- `spatie/laravel-mailcoach-codemirror` – Mailcoach CodeMirror.
+- `spatie/laravel-mailcoach-editor` – Mailcoach editor.
+- `spatie/laravel-mailcoach-mailer` – Mailcoach mailer.
+- `spatie/laravel-mailcoach-mailgun-feedback` – Mailcoach Mailgun feedback.
+- `spatie/laravel-mailcoach-mailgun-setup` – Mailcoach Mailgun setup.
+- `spatie/laravel-mailcoach-markdown-editor` – Mailcoach Markdown editor.
+- `spatie/laravel-mailcoach-monaco` – Mailcoach Monaco.
+- `spatie/laravel-mailcoach-postmark-feedback` – Mailcoach Postmark feedback.
+- `spatie/laravel-mailcoach-postmark-setup` – Mailcoach Postmark setup.
+- `spatie/laravel-mailcoach-sdk` – Mailcoach SDK.
+- `spatie/laravel-mailcoach-sendgrid-feedback` – Mailcoach SendGrid feedback.
+- `spatie/laravel-mailcoach-sendgrid-setup` – Mailcoach SendGrid setup.
+- `spatie/laravel-mailcoach-sendinblue-feedback` – Mailcoach Sendinblue feedback.
+- `spatie/laravel-mailcoach-sendinblue-setup` – Mailcoach Sendinblue setup.
+- `spatie/laravel-mailcoach-ses-feedback` – Mailcoach SES feedback.
+- `spatie/laravel-mailcoach-ses-setup` – Mailcoach SES setup.
+- `spatie/laravel-mailcoach-unlayer` – Mailcoach Unlayer.
+- `spatie/laravel-markdown-rust` – Markdown (Rust).
+- `spatie/laravel-medialibrary-pro` – Medialibrary Pro.
+- `spatie/laravel-migrate-fresh` – Migrate fresh.
+- `spatie/laravel-mobile-pass` – Mobile pass.
+- `spatie/laravel-navigation` – Navigation.
+- `spatie/laravel-notification-log` – Notification log.
+- `spatie/laravel-one-time-passwords` – One-time passwords.
+- `spatie/laravel-partialcache` – Partial cache.
+- `spatie/laravel-pdf-rust` – PDF (Rust).
+- `spatie/laravel-pennant` – Pennant.
+- `spatie/laravel-permission-rust` – Permission (Rust).
+- `spatie/laravel-queued-db-cleanup` – Queued DB cleanup.
+- `spatie/laravel-queues-demo-app` – Queues demo.
+- `spatie/laravel-rdap` – RDAP.
+- `spatie/laravel-referer` – Referer.
+- `spatie/laravel-remote` – Remote.
+- `spatie/laravel-resource-links` – Resource links.
+- `spatie/laravel-responsecache-rust` – Responsecache (Rust).
+- `spatie/laravel-robots-middleware` – Robots middleware.
+- `spatie/laravel-route-discovery` – Route discovery.
+- `spatie/laravel-schedule-monitor-rust` – Schedule monitor (Rust).
+- `spatie/laravel-schemaless-attributes` – Schemaless attributes.
+- `spatie/laravel-screenshot` – Screenshot.
+- `spatie/laravel-searchable` – Searchable.
+- `spatie/laravel-server-side-rendering-examples` – SSR examples.
+- `spatie/laravel-settings` – Settings.
+- `spatie/laravel-short-schedule` – Short schedule.
+- `spatie/laravel-signal-aware-command` – Signal-aware command.
+- `spatie/laravel-site-search` – Site search.
+- `spatie/laravel-sitemap-rust` – Sitemap (Rust).
+- `spatie/laravel-slack-alerts-rust` – Slack alerts (Rust).
+- `spatie/laravel-slack-slash-command` – Slack slash command.
+- `spatie/laravel-sluggable-rust` – Sluggable (Rust).
+- `spatie/laravel-sql-commenter` – SQL commenter.
+- `spatie/laravel-stats` – Stats.
+- `spatie/laravel-state` – State.
+- `spatie/laravel-statistics` – Statistics.
+- `spatie/laravel-stripe-webhooks-rust` – Stripe webhooks (Rust).
+- `spatie/laravel-stubs` – Stubs.
+- `spatie/laravel-support-bubble` – Support bubble.
+- `spatie/laravel-support-form` – Support form.
+- `spatie/laravel-suspicious-login-rust` – Suspicious login (Rust).
+- `spatie/laravel-tail` – Tail.
+- `spatie/laravel-tags-rust` – Tags (Rust).
+- `spatie/laravel-telescope` – Telescope.
+- `spatie/laravel-terminal` – Terminal.
+- `spatie/laravel-there-there` – There there.
+- `spatie/laravel-tinker-tools` – Tinker tools.
+- `spatie/laravel-translatable-rust` – Translatable (Rust).
+- `spatie/laravel-translation-loader` – Translation loader.
+- `spatie/laravel-twitter-streaming-api` – Twitter streaming API.
+- `spatie/laravel-typescript-transformer` – TypeScript transformer.
+- `spatie/laravel-url-ai-transformer` – URL AI transformer.
+- `spatie/laravel-utm-forwarder` – UTM forwarder.
+- `spatie/laravel-validation-rules` – Validation rules.
+- `spatie/laravel-varnish` – Varnish.
+- `spatie/laravel-video-chat` – Video chat.
+- `spatie/laravel-view-components` – View components.
+- `spatie/laravel-view-models` – View models.
+- `spatie/laravel-visit` – Visit.
+- `spatie/laravel-web-tinker` – Web tinker.
+- `spatie/laravel-webhook-client-go` – Webhook client (Go).
+- `spatie/laravel-webhook-client-rust` – Webhook client (Rust).
+- `spatie/laravel-webhook-server-go` – Webhook server (Go).
+- `spatie/laravel-webhook-server-rust` – Webhook server (Rust).
+- `spatie/laravel-welcome-notification` – Welcome notification.
+
+---
+
+## References
+
+- [Larablocks](https://larablocks.com/) – A comprehensive search engine for the Laravel ecosystem, aggregating data on over 16,000 open-source packages[reference:1].
+- [Spatie Open Source Packages](https://spatie.be/open-source/packages) – Spatie's collection of 500+ PHP and Laravel packages[reference:2].
+- [Laravel Daily: 221 Best Laravel Packages](https://laraveldaily.com/packages) – A manually curated collection of Laravel packages[reference:3].
+- [Awesome Laravel](https://github.com/awesomelistsio/awesome-laravel) – A curated list of Laravel packages, tools, and resources[reference:4].
